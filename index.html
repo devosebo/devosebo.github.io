@@ -59,8 +59,11 @@
     .app-info .name { font-weight: 600; font-size: 16px; }
     .app-info .desc { font-size: 13px; color: var(--text-secondary); }
 
-    footer { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 64px; font-size: 13px; color: var(--text-secondary); }
-    footer a { color: var(--text); }
+    footer { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 64px; font-size: 13px; color: #555; }
+    footer a { color: inherit; }
+    @media (prefers-color-scheme: dark) {
+      footer { color: #bbb; }
+    }
   </style>
   <script defer data-goatcounter="https://stats.sebastianvogel.at/count" src="https://stats.sebastianvogel.at/count.js"></script>
 </head>
