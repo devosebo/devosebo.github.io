@@ -59,7 +59,8 @@
     .app-info .name { font-weight: 600; font-size: 16px; }
     .app-info .desc { font-size: 13px; color: var(--text-secondary); }
 
-    footer { margin-top: 64px; font-size: 13px; color: var(--text-secondary); }
+    footer { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 64px; font-size: 13px; color: var(--text-secondary); }
+    footer a { color: var(--text); }
   </style>
   <script defer data-goatcounter="https://stats.sebastianvogel.at/count" src="https://stats.sebastianvogel.at/count.js"></script>
 </head>
@@ -205,7 +206,10 @@
   </ul>
 </div>
 
-<footer>&copy; 2026 Sebastian Vogel</footer>
+<footer>
+  <span>&copy; 2026 Sebastian Vogel</span>
+  <a href="privacy.html">Privacy notice</a>
+</footer>
 
 <script>
   // Obfuscated email
