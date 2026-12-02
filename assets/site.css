@@ -4,7 +4,7 @@
   color-scheme: light dark;
   --bg: #fff;
   --text: #1a1a1a;
-  --text-secondary: #888;
+  --text-secondary: #6b6b6b;
   --muted: #555;
   --card-border: #eee;
   --card-hover: #f7f7f7;
@@ -16,7 +16,7 @@
   :root {
     --bg: #111;
     --text: #f0f0f0;
-    --text-secondary: #666;
+    --text-secondary: #8f8f8f;
     --muted: #bbb;
     --card-border: #2e2e2e;
     --card-hover: #1e1e1e;
@@ -47,6 +47,8 @@ footer {
   font-size: 13px;
   color: var(--muted);
 }
+
+.footer-links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
 
 .back-link { color: var(--muted); font-size: 13px; margin-bottom: 16px; }
 .notice section { margin-top: 24px; }

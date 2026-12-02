@@ -19,13 +19,13 @@
     :root {
       color-scheme: light dark;
       --bg: #f6f3ec; --bg-2: #efeae0; --ink: #16120d; --muted: #655f56;
-      --hair: rgba(22,18,13,.13); --surface: #fff; --accent: #0875ce;
+      --hair: rgba(22,18,13,.13); --surface: #fff; --accent: #0875ce; --accent-ink: #0a5fa8;
       --glow: rgba(0,136,255,.11); --glow-2: rgba(48,195,62,.08);
     }
     @media (prefers-color-scheme: dark) {
       :root {
         --bg: #0b0d0f; --bg-2: #111417; --ink: #f2f0ec; --muted: #a5a8ad;
-        --hair: rgba(255,255,255,.14); --surface: #171b20; --accent: #69b9ff;
+        --hair: rgba(255,255,255,.14); --surface: #171b20; --accent: #69b9ff; --accent-ink: #69b9ff;
         --glow: rgba(0,136,255,.19); --glow-2: rgba(48,195,62,.10);
       }
     }
@@ -50,7 +50,7 @@
     .features { background: var(--bg-2); border-block: 1px solid var(--hair); }
     .features-inner { max-width: 1120px; margin: auto; padding: 48px 24px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
     .feature + .feature { border-left: 1px solid var(--hair); padding-left: 32px; }
-    .number { font-size: 12px; font-variant-numeric: tabular-nums; color: var(--accent); margin-bottom: 12px; }
+    .number { font-size: 12px; font-variant-numeric: tabular-nums; color: var(--accent-ink); margin-bottom: 12px; }
     h2 { font-size: 18px; font-weight: 600; letter-spacing: -.02em; margin-bottom: 10px; }
     .feature p { font-size: 14px; color: var(--muted); }
     .privacy { max-width: 760px; margin: auto; padding: 76px 24px; text-align: center; }
@@ -61,6 +61,7 @@
     .pills span { background: var(--surface); border: 1px solid var(--hair); border-radius: 99px; padding: 6px 13px; font-size: 12px; color: var(--muted); }
     footer { max-width: 1120px; margin: auto; border-top: 1px solid var(--hair); padding: 26px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 13px; color: var(--muted); }
     footer a { padding-block: 10px; }
+    .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 18px; }
     @media (max-width: 640px) {
       nav { padding: 16px 20px; }
       .hero { padding: 36px 20px 56px; }
@@ -70,7 +71,7 @@
       footer { justify-content: center; text-align: center; }
     }
   </style>
-  <script defer data-goatcounter="https://stats.sebastianvogel.at/count" src="https://stats.sebastianvogel.at/count.js"></script>
+  <script defer data-goatcounter="https://stats.sebastianvogel.at/count" src="/assets/count.js"></script>
 </head>
 <body>
   <div class="glow" aria-hidden="true"></div>
@@ -101,6 +102,6 @@
       <div class="pills"><span>Private by default</span><span>Optional iCloud sync</span><span>Import &amp; export</span></div>
     </section>
   </main>
-  <footer><span>© 2026 Sebastian Vogel</span><span>🇪🇺 Made in the EU</span><a href="../">sebastianvogel.at</a></footer>
+  <footer><span>© 2026 Sebastian Vogel</span><span>🇪🇺 Made in the EU</span><span class="footer-links"><a href="/privacy/">Privacy</a><a href="/impressum/">Impressum</a></span><a href="../">sebastianvogel.at</a></footer>
 </body>
 </html>

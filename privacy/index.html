@@ -16,6 +16,17 @@
   <p>Sebastian Vogel operates this site.</p>
 
   <section>
+    <h2>Controller</h2>
+    <p>The controller is Sebastian Vogel, Brussels, Belgium.</p>
+    <p>Contact by email: <span id="_email"></span><noscript>please enable JavaScript to see the email address.</noscript></p>
+  </section>
+
+  <section>
+    <h2>Hosting</h2>
+    <p>This site is hosted on GitHub Pages (GitHub, Inc., USA), which logs visitors' IP addresses for security purposes. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
+  </section>
+
+  <section>
     <h2>Website analytics</h2>
     <p>Self-hosted GoatCounter counts visits, referrals, and selected clicks. It uses no cookies and keeps aggregate statistics for 365 days. IP addresses and browser information are used temporarily to count visits.</p>
   </section>
@@ -26,13 +37,32 @@
   </section>
 
   <section>
+    <h2>Legal basis</h2>
+    <p>The legal basis is legitimate interests (Art. 6(1)(f) GDPR) in operating, securing and measuring the site.</p>
+  </section>
+
+  <section>
     <h2>Contact and privacy rights</h2>
-    <p>For privacy requests, use the email link on the <a href="/">homepage</a>. You can also contact your data protection authority. For the app, see the <a href="/moniq/privacy.html">Moniq privacy notice</a>.</p>
+    <p>For privacy requests, use the email address above or the email link on the <a href="/">homepage</a>. You can request access to, correction or deletion of your personal data, or object to its processing. You can also complain to a data protection authority. For the app, see the <a href="/moniq/privacy.html">Moniq privacy notice</a>.</p>
   </section>
 </main>
 <footer>
   <span>&copy; 2026 Sebastian Vogel</span>
-  <span>Updated 2 December 2026</span>
+  <span class="footer-links">
+    <a href="/impressum/">Impressum</a>
+    <span>Updated 2 December 2026</span>
+  </span>
 </footer>
+<script>
+  // Obfuscated email
+  (function () {
+    var e = [48,55,46,116,97,120,105,115,46,115,104,97,107,101,64,105,99,108,111,117,100,46,99,111,109];
+    var a = e.map(function (c) { return String.fromCharCode(c); }).join('');
+    var link = document.createElement('a');
+    link.href = 'mailto:' + a;
+    link.textContent = a;
+    document.getElementById('_email').appendChild(link);
+  })();
+</script>
 </body>
 </html>
