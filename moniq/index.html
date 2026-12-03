@@ -198,14 +198,12 @@
       align-items: start;
       justify-items: center;
     }
-    .phone {
-      position: relative;
+    .phone { width: 100%; max-width: 300px; margin: 0; }
+    .phone-frame {
       background: var(--phone-frame);
       border-radius: 46px;
       padding: 7px;
       box-shadow: 0 30px 70px -30px rgba(0,0,0,0.45), 0 0 0 1px var(--hair);
-      width: 100%;
-      max-width: 300px;
       overflow: hidden;
     }
     .phone.tilt-up { transform: translateY(32px); }
@@ -216,9 +214,7 @@
       border-radius: 40px;
     }
     .phone-label {
-      position: absolute;
-      bottom: -28px;
-      left: 0; right: 0;
+      margin-top: 12px;
       text-align: center;
       font-size: 11px;
       letter-spacing: 0.12em;
@@ -377,22 +373,22 @@
 
   <!-- Four screens: Enter · Overview · Categories · Transactions (light + dark) -->
   <section class="stage" aria-label="App screenshots">
-    <div class="phone tilt-up">
-      <img class="shot" src="assets/screen-enter.webp?v=20261202" width="750" height="1631" decoding="async" alt="Moniq — Enter screen in light mode showing a new entry with category tiles and a numeric keypad">
-      <div class="phone-label">Enter</div>
-    </div>
-    <div class="phone">
-      <img class="shot" src="assets/screen-overview.webp?v=20261202" width="750" height="1631" loading="lazy" decoding="async" alt="Moniq — Overview screen in light mode showing monthly needs, wants, and savings against targets">
-      <div class="phone-label">Overview</div>
-    </div>
-    <div class="phone tilt-up">
-      <img class="shot" src="assets/screen-categories.webp?v=20261202" width="750" height="1631" loading="lazy" decoding="async" alt="Moniq — Categories screen in dark mode showing spending trends and category breakdowns">
-      <div class="phone-label">Categories</div>
-    </div>
-    <div class="phone">
-      <img class="shot" src="assets/screen-transactions.webp?v=20261202" width="750" height="1631" loading="lazy" decoding="async" alt="Moniq — Transactions screen in dark mode listing upcoming and recent expenses">
-      <div class="phone-label">Transactions</div>
-    </div>
+    <figure class="phone tilt-up">
+      <div class="phone-frame"><img class="shot" src="assets/screen-enter.webp?v=20261202" width="750" height="1631" decoding="async" alt="Moniq — Enter screen in light mode showing a new entry with category tiles and a numeric keypad"></div>
+      <figcaption class="phone-label">Enter</figcaption>
+    </figure>
+    <figure class="phone">
+      <div class="phone-frame"><img class="shot" src="assets/screen-overview.webp?v=20261202" width="750" height="1631" loading="lazy" decoding="async" alt="Moniq — Overview screen in light mode showing monthly needs, wants, and savings against targets"></div>
+      <figcaption class="phone-label">Overview</figcaption>
+    </figure>
+    <figure class="phone tilt-up">
+      <div class="phone-frame"><img class="shot" src="assets/screen-categories.webp?v=20261202" width="750" height="1631" loading="lazy" decoding="async" alt="Moniq — Categories screen in dark mode showing spending trends and category breakdowns"></div>
+      <figcaption class="phone-label">Categories</figcaption>
+    </figure>
+    <figure class="phone">
+      <div class="phone-frame"><img class="shot" src="assets/screen-transactions.webp?v=20261202" width="750" height="1631" loading="lazy" decoding="async" alt="Moniq — Transactions screen in dark mode listing upcoming and recent expenses"></div>
+      <figcaption class="phone-label">Transactions</figcaption>
+    </figure>
   </section>
 
   <section class="backstory">
@@ -459,8 +455,6 @@
   <div class="foot-links">
     <a href="privacy.html">Privacy</a>
     <a href="terms.html">Terms</a>
-    <a href="/privacy/">Website privacy</a>
-    <a href="/impressum/">Impressum</a>
     <span id="_cl"></span>
   </div>
 </footer>
@@ -470,7 +464,10 @@
   (function(){
     var e=[103,114,105,100,95,110,97,112,107,105,110,95,49,104,64,105,99,108,111,117,100,46,99,111,109];
     var a=e.map(function(c){return String.fromCharCode(c);}).join('');
-    document.getElementById('_cl').innerHTML='<a href="mailto:'+a+'">Contact</a>';
+    var link=document.createElement('a');
+    link.href='mailto:'+a;
+    link.textContent='Email';
+    document.getElementById('_cl').appendChild(link);
   })();
 </script>
 
