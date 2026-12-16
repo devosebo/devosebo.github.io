@@ -5,12 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Moniq — Personal finance, simplified.</title>
   <meta name="description" content="Moniq is a free iPhone expense tracker. Log income and expenses fast, privately, with no account required. Available on the Apple App Store.">
-  <link rel="canonical" href="https://sebastianvogel.at/moniq/">
+  <link rel="canonical" href="https://moniq.cc/">
+  <script>
+    if (location.hostname === "sebastianvogel.at") {
+      const canonical = document.querySelector('link[rel="canonical"]').href;
+      location.replace(canonical + location.search + location.hash);
+    }
+  </script>
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://sebastianvogel.at/moniq/">
+  <meta property="og:url" content="https://moniq.cc/">
   <meta property="og:title" content="Moniq — Personal finance, simplified.">
   <meta property="og:description" content="A private expense tracker for iPhone. Speed, privacy, simplicity.">
-  <meta property="og:image" content="https://sebastianvogel.at/moniq/assets/moniq-icon.png">
+  <meta property="og:image" content="https://moniq.cc/assets/moniq-icon.png">
   <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/png" href="assets/moniq-icon.png?v=20260424">
   <link rel="apple-touch-icon" href="assets/moniq-icon.png?v=20260424">
@@ -341,7 +347,7 @@
       * { transition: none !important; }
     }
   </style>
-  <script defer data-goatcounter="https://stats.sebastianvogel.at/count" src="/assets/count.js"></script>
+  <script defer data-goatcounter="https://stats.sebastianvogel.at/count" data-goatcounter-settings='{"path":"/moniq/"}' src="https://sebastianvogel.at/assets/count.js"></script>
 </head>
 <body>
 

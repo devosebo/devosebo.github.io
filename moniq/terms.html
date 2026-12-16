@@ -5,12 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Terms of Use — Moniq</title>
   <meta name="description" content="Terms of use for Moniq — Simple Expense Tracker for iPhone.">
-  <link rel="canonical" href="https://sebastianvogel.at/moniq/terms.html">
+  <link rel="canonical" href="https://moniq.cc/terms">
+  <script>
+    if (location.hostname === "sebastianvogel.at") {
+      const canonical = document.querySelector('link[rel="canonical"]').href;
+      location.replace(canonical + location.search + location.hash);
+    }
+  </script>
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://sebastianvogel.at/moniq/terms.html">
+  <meta property="og:url" content="https://moniq.cc/terms">
   <meta property="og:title" content="Terms of Use — Moniq">
   <meta property="og:description" content="Terms of use for Moniq — Simple Expense Tracker for iPhone.">
-  <meta property="og:image" content="https://sebastianvogel.at/moniq/assets/moniq-icon.png">
+  <meta property="og:image" content="https://moniq.cc/assets/moniq-icon.png">
   <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/png" href="assets/moniq-icon.png?v=20260424">
   <link rel="apple-touch-icon" href="assets/moniq-icon.png?v=20260424">
@@ -53,7 +59,7 @@
     footer a { color: var(--ink-3); }
     footer a:hover { color: var(--ink); text-decoration: none; }
   </style>
-  <script defer data-goatcounter="https://stats.sebastianvogel.at/count" src="/assets/count.js"></script>
+  <script defer data-goatcounter="https://stats.sebastianvogel.at/count" data-goatcounter-settings='{"path":"/moniq/terms.html"}' src="https://sebastianvogel.at/assets/count.js"></script>
 </head>
 <body>
 
@@ -107,7 +113,7 @@ Sebastian Vogel<br>
 <footer>
   <a href="./">← <span data-brand>Moniq</span></a>
   <a href="privacy.html">Privacy Policy</a>
-  <a href="/impressum/">Impressum</a>
+  <a href="https://sebastianvogel.at/impressum/">Impressum</a>
 </footer>
 
 <script>
