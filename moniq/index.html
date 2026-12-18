@@ -7,9 +7,12 @@
   <meta name="description" content="Moniq is a free iPhone expense tracker. Log income and expenses fast, privately, with no account required. Available on the Apple App Store.">
   <link rel="canonical" href="https://moniq.cc/">
   <script>
-    if (location.hostname === "sebastianvogel.at") {
-      const canonical = document.querySelector('link[rel="canonical"]').href;
-      location.replace(canonical + location.search + location.hash);
+    // The old site serves these same files under /moniq/.
+    if (location.pathname === "/moniq" || location.pathname.startsWith("/moniq/")) {
+      const canonical = new URL(document.querySelector('link[rel="canonical"]').href);
+      if (location.origin !== canonical.origin) {
+        location.replace(canonical.href + location.search + location.hash);
+      }
     }
   </script>
   <meta property="og:type" content="website">
@@ -347,7 +350,6 @@
       * { transition: none !important; }
     }
   </style>
-  <script defer data-goatcounter="https://stats.sebastianvogel.at/count" data-goatcounter-settings='{"path":"/moniq/"}' src="https://sebastianvogel.at/assets/count.js"></script>
 </head>
 <body>
 
@@ -372,7 +374,7 @@
     <h1>Personal finance,<br><em>simplified.</em></h1>
     <p class="lede">Log expenses in seconds, see where your money goes, and set your own budget targets. No Moniq account required.</p>
     <div class="ctas">
-      <a class="cta" data-goatcounter-click="moniq-app-store" data-goatcounter-title="Moniq App Store click" href="https://apps.apple.com/us/app/moniq-simple-expense-tracker/id6762153392" target="_blank" rel="noopener">Download on the App Store →</a>
+      <a class="cta" href="https://apps.apple.com/us/app/moniq-simple-expense-tracker/id6762153392" target="_blank" rel="noopener">Download on the App Store →</a>
       <a class="cta-ghost" href="#privacy">Read the privacy promise</a>
     </div>
   </section>
