@@ -1,6 +1,7 @@
 {
   "badge": "Disponible sur l’App Store",
   "choose_screenshot": "Choisir une capture d’écran",
+  "contact": "Contact",
   "description": "Moniq est une app gratuite pour iPhone. Notez rapidement vos revenus et vos dépenses en toute confidentialité, sans compte Moniq.",
   "download": "Télécharger sur l’App Store",
   "feature_text_1": "Saisissez un montant et choisissez une catégorie. Inversez la grille de catégories pour l’utiliser de la main gauche ou droite.",
@@ -49,7 +50,6 @@
   "story_text_1": "J’ai utilisé des apps de suivi des dépenses pendant des années. Certaines ont été abandonnées, d’autres sont passées à l’abonnement ou sont devenues si complexes que je ne les ouvrais plus.",
   "story_text_2": "J’ai donc créé ma propre app. Je l’utilise tous les jours, ce qui m’aide à voir ce qui mérite d’être amélioré et à garder l’essentiel. Vos données vous appartiennent toujours. C’est pourquoi l’import et l’export font partie de Moniq depuis le début.",
   "story_title": "Pourquoi j’ai créé Moniq",
-  "support": "Contacter l’assistance",
   "terms_description": "Conditions d’utilisation de Moniq, l’app de suivi des dépenses sur iPhone.",
   "terms_title_doc": "Conditions d’utilisation",
   "title": "Moniq — Suivi privé des dépenses sur iPhone"
