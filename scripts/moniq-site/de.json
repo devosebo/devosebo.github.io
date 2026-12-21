@@ -1,6 +1,7 @@
 {
   "badge": "Im App Store erhältlich",
   "choose_screenshot": "Ansicht auswählen",
+  "contact": "Kontakt",
   "description": "Moniq ist ein kostenloser Ausgabentracker fürs iPhone. Erfasse Einnahmen und Ausgaben schnell und privat, ganz ohne Moniq-Konto.",
   "download": "Im App Store laden",
   "feature_text_1": "Gib einen Betrag ein und wähle eine Kategorie. Die Kategorien kannst du für die Bedienung mit links oder rechts spiegeln.",
@@ -49,7 +50,6 @@
   "story_text_1": "Jahrelang habe ich Apps zum Erfassen meiner Ausgaben genutzt. Irgendwann wurden sie nicht mehr gepflegt, führten Abos ein oder wurden so umfangreich, dass ich sie kaum noch öffnete.",
   "story_text_2": "Also habe ich meine eigene App gebaut. Weil ich sie täglich nutze, merke ich schnell, was besser werden kann und was ich weglassen kann. Deine Daten bleiben dabei immer deine. Deshalb gehören Import und Export von Anfang an dazu.",
   "story_title": "Warum ich Moniq gebaut habe",
-  "support": "Support per E-Mail",
   "terms_description": "Nutzungsbedingungen für Moniq, den Ausgabentracker fürs iPhone.",
   "terms_title_doc": "Nutzungsbedingungen",
   "title": "Moniq — Privater Ausgabentracker fürs iPhone"

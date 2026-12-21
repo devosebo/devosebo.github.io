@@ -132,6 +132,14 @@ footer {
 footer a { color: var(--ink-3); text-decoration: none; }
 footer a:hover { color: var(--ink); }
 .foot-links { display: flex; gap: 22px; flex-wrap: wrap; }
+.foot-links .contact-button {
+  padding: 0 18px;
+  border: 1px solid var(--hair-strong);
+  border-radius: 99px;
+  color: var(--ink);
+  font-weight: 600;
+}
+.foot-links .contact-button:hover { background: var(--toggle-bg); }
 .foot-eu { font-size: 13px; color: var(--ink-3); }
 
 @media (max-width: 480px) {

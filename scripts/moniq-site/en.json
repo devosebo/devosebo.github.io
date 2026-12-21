@@ -1,6 +1,7 @@
 {
   "badge": "Available on the Apple App Store",
   "choose_screenshot": "Choose a screenshot",
+  "contact": "Contact",
   "description": "Moniq is a free iPhone expense tracker. Log income and expenses fast, privately, with no account required. Available on the Apple App Store.",
   "download": "Download on the App Store",
   "feature_text_1": "Log an amount and pick a category. Set the category grid to suit your preferred hand.",
@@ -49,7 +50,6 @@
   "story_text_1": "I used expense trackers for years. Then they went unmaintained, added subscriptions, or grew so bloated I stopped opening them.",
   "story_text_2": "So I built my own. I use it every day, which means every improvement matters to me personally and it stays lean because I live with it. And whatever happens — your data is always yours. Import and export are core, not an afterthought.",
   "story_title": "Built because nothing else did the job.",
-  "support": "Email support",
   "terms_description": "Terms of use for Moniq, the expense tracker for iPhone.",
   "terms_title_doc": "Terms of Use",
   "title": "Moniq — Private Expense Tracker for iPhone"

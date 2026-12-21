@@ -17,7 +17,8 @@ LANGUAGES = {
 }
 PAGE = Template((SOURCE / "page.html").read_text(encoding="utf-8"))
 LANDING = Template((SOURCE / "landing.html").read_text(encoding="utf-8"))
-SUPPORT_ADDRESS = "grid_napkin_1h@icloud.com"
+SUPPORT_ADDRESS = "support@moniq.cc"
+APP_STORE = "https://apps.apple.com/app/apple-store/id6762153392?pt=128768584&ct=web-{lang}&mt=8"
 
 
 def route(lang, name=""):
@@ -25,9 +26,11 @@ def route(lang, name=""):
     return prefix + name
 
 
-def support_link(label):
+def support_link(label=None, css_class=None):
     address = "".join(f"&#{ord(char)};" for char in SUPPORT_ADDRESS)
-    return f'<!--email_off--><a href="mailto:{address}">{escape(label)}</a><!--/email_off-->'
+    text = escape(label) if label else address
+    attribute = f' class="{css_class}"' if css_class else ""
+    return f'<!--email_off--><a{attribute} href="mailto:{address}">{text}</a><!--/email_off-->'
 
 
 def anchor(href, label, lang=None, current=False):
@@ -36,8 +39,8 @@ def anchor(href, label, lang=None, current=False):
     return f'    <a href="{href}"{language}{active}>{escape(label)}</a>\n'
 
 
-def landing(lang, copy, canonical, storefront, currency):
-    store = f"https://apps.apple.com/{storefront}/app/moniq-simple-expense-tracker/id6762153392"
+def landing(lang, copy, canonical, currency):
+    store = APP_STORE.format(lang=lang)
     data = {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
@@ -60,7 +63,7 @@ def landing(lang, copy, canonical, storefront, currency):
     )
     body = LANDING.substitute(
         {key: escape(value) for key, value in copy.items()},
-        store_url=store,
+        store_url=escape(store),
         image_suffix="" if lang == "en" else f"-{lang}",
     )
     return "<main>\n" + body + "</main>", assets
@@ -76,16 +79,16 @@ def document(name, heading, support):
 
 
 def render(lang, name, copy):
-    _, locale, storefront, currency = LANGUAGES[lang]
+    _, locale, _, currency = LANGUAGES[lang]
     path = "/impressum" if name == "impressum" else route(lang, name)
     canonical = ORIGIN + path
-    support = support_link(copy["support"])
+    support = support_link()
     assets = ""
     if not name:
         title = copy["title"]
         description = copy["description"]
         social = copy["social_description"]
-        content, assets = landing(lang, copy, canonical, storefront, currency)
+        content, assets = landing(lang, copy, canonical, currency)
     elif name == "impressum":
         title = "Impressum / Legal Notice / Mentions légales — Moniq"
         description = social = "Impressum, legal notice and mentions légales for moniq.cc. Contact the operator of the Moniq website."
@@ -122,7 +125,7 @@ def render(lang, name, copy):
         social_description=escape(social), og_locale=locale, page_assets=assets,
         alternates=alternates, stats_settings=json.dumps({"path": stats_path}, separators=(",", ":")),
         home=route(lang), language_label=escape(copy["language_label"]), language_links=languages,
-        main=content, made_in_eu=escape(copy["made_in_eu"]), footer_links=footer, support_link=support,
+        main=content, made_in_eu=escape(copy["made_in_eu"]), footer_links=footer, contact_link=support_link(copy["contact"], "contact-button"),
     )
 
 
