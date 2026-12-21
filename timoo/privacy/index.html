@@ -23,7 +23,7 @@
   <ul>
     <li><strong>Local Storage</strong>: All tracking data is stored in your device's local database</li>
     <li><strong>iCloud Sync</strong>: When enabled, supported records are mirrored to the private CloudKit database associated with your Apple account</li>
-    <li><strong>iCloud Sync is optional and off unless you turn it on</strong>: Your data then lives in your private iCloud container, which only you can access with your Apple Account. We cannot see or read it, and Apple handles it under Apple's own privacy terms</li>
+    <li><strong>iCloud Sync is optional and off unless you turn it on</strong>: Your data then lives in your private iCloud account, which only you can access with your Apple Account. We have no access to it, and Apple handles it under Apple's own privacy terms</li>
     <li><strong>No Central Servers</strong>: Timoo does not operate backend servers that collect or store your tracking data</li>
   </ul>
   <h2>Permissions</h2>
@@ -50,6 +50,7 @@
     <li>Share your data with third parties</li>
     <li>Sell or monetize your personal data</li>
     <li>Require account creation or login</li>
+    <li>Include third-party analytics, advertising or tracking SDKs</li>
     <li>Access your contacts, photos, or other private data</li>
   </ul>
   <h2>Backup and Restore</h2>
@@ -64,7 +65,7 @@
   <ul>
     <li><strong>Delete Data</strong>: All data is permanently removed when you uninstall the app, except iCloud backups (managed by Apple)</li>
     <li><strong>Delete Specific Data</strong>: You can delete individual entries, absences, and tags within the app</li>
-    <li><strong>Soft Deletes</strong>: Deleted data is marked for 30-day purge but can be recovered before then via manual backups</li>
+    <li><strong>Reset and Uninstall</strong>: Uninstalling the app removes its data from your device. If iCloud sync was on, a copy remains in your private iCloud account until you remove it there</li>
   </ul>
   <h2>Third-Party Services</h2>
   <p>Timoo uses only Apple frameworks:</p>
@@ -74,6 +75,8 @@
     <li><strong>iCloud</strong>: Optional encrypted sync (Apple manages)</li>
     <li><strong>UserNotifications</strong>: Device-local reminder scheduling</li>
   </ul>
+  <h2>Children</h2>
+  <p>Timoo is not directed at children under 13 and does not knowingly collect information from children.</p>
   <h2>Changes to This Policy</h2>
   <p>We may update this Privacy Policy periodically. Changes will be noted with an updated date. Your continued use of Timoo after changes constitutes acceptance.</p>
   <h2>Contact</h2>
@@ -89,7 +92,7 @@
 <script>
   // Obfuscated email
   (function () {
-    var e = [48,55,46,116,97,120,105,115,46,115,104,97,107,101,64,105,99,108,111,117,100,46,99,111,109];
+    var e = [103,114,105,100,95,110,97,112,107,105,110,95,49,104,64,105,99,108,111,117,100,46,99,111,109];
     var a = e.map(function (c) { return String.fromCharCode(c); }).join('');
     var link = document.createElement('a');
     link.href = 'mailto:' + a;
