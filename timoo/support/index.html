@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Support for the Timoo time tracking app.">
+  <title>Timoo Support | Sebastian Vogel</title>
+  <link rel="canonical" href="https://sebastianvogel.at/timoo/support/">
+  <link rel="icon" type="image/png" href="/assets/favicon.png?v=20260707">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<main class="notice">
+  <p class="back-link"><a href="/timoo/">Back to Timoo</a></p>
+  <h1>Timoo support</h1>
+  <p>Questions, bug reports or feature ideas for Timoo? Send an email and include your iPhone model, iOS version and the Timoo version (Settings &gt; About).</p>
+  <p>Email: <span id="_email"></span><noscript>please enable JavaScript to see the email address.</noscript></p>
+  <p>Your data stays on your device unless you turn on iCloud sync. See the <a href="/timoo/privacy/">privacy policy</a>.</p>
+</main>
+<footer>
+  <span>&copy; 2026 Sebastian Vogel</span>
+  <span class="footer-links"><a href="/timoo/privacy/">Privacy policy</a><a href="/timoo/terms/">Terms</a><a href="/timoo/support/">Support</a><a href="/impressum/">Impressum</a></span>
+</footer>
+<script>
+  // Obfuscated email
+  (function () {
+    var e = [48,55,46,116,97,120,105,115,46,115,104,97,107,101,64,105,99,108,111,117,100,46,99,111,109];
+    var a = e.map(function (c) { return String.fromCharCode(c); }).join('');
+    var link = document.createElement('a');
+    link.href = 'mailto:' + a;
+    link.textContent = a;
+    document.getElementById('_email').appendChild(link);
+  })();
+</script>
+</body>
+</html>
