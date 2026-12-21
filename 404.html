@@ -7,6 +7,13 @@
   <title>Page not found | Sebastian Vogel</title>
   <link rel="icon" type="image/png" href="/assets/favicon.png?v=20260707">
   <link rel="stylesheet" href="/assets/site.css">
+  <script>
+    // The Moniq site moved to moniq.cc. Send old /moniq/ links to the same page there.
+    if (location.pathname === "/moniq" || location.pathname.startsWith("/moniq/")) {
+      const path = location.pathname.replace(/^\/moniq/, "").replace(/\.html$/, "").replace(/\/index$/, "/") || "/";
+      location.replace("https://moniq.cc" + path + location.search + location.hash);
+    }
+  </script>
 </head>
 <body>
 <main class="notice">
