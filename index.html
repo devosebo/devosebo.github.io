@@ -14,8 +14,72 @@
   <link rel="canonical" href="https://sebastianvogel.at/">
   <link rel="icon" type="image/png" href="assets/favicon.png?v=20260707">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=20260707">
-  <link rel="stylesheet" href="/assets/site.css">
   <style>
+    /* Copy of /assets/site.css, inlined so the start page renders without a second request. Change both. */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      color-scheme: light dark;
+      --bg: #fff;
+      --text: #1a1a1a;
+      --text-secondary: #6b6b6b;
+      --muted: #555;
+      --card-border: #eee;
+      --card-hover: #f7f7f7;
+      --toggle-bg: #f0f0f0;
+      --toggle-border: #ddd;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111;
+        --text: #f0f0f0;
+        --text-secondary: #8f8f8f;
+        --muted: #bbb;
+        --card-border: #2e2e2e;
+        --card-hover: #1e1e1e;
+        --toggle-bg: #2a2a2a;
+        --toggle-border: #3a3a3a;
+      }
+    }
+
+    body {
+      font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      padding: 80px 24px;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    h1 { font-size: 22px; font-weight: 700; margin-bottom: 16px; }
+    h2 { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 16px; }
+    a { color: inherit; }
+
+    footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px 18px;
+      margin-top: 64px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .footer-links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+
+    .back-link { color: var(--muted); font-size: 13px; margin-bottom: 16px; }
+    .notice section { margin-top: 24px; }
+    .notice h2 { margin-bottom: 6px; }
+
+    /* Long-form text (privacy policy, terms, support): the reset above removes all spacing, so restore it */
+    .notice p, .notice ul { margin-bottom: 12px; }
+    .notice ul { padding-left: 1.4em; }
+    .notice li { margin-bottom: 6px; }
+    .notice > h2 { margin-top: 32px; margin-bottom: 8px; }
+    .notice > h3 { font-size: 16px; font-weight: 600; margin-top: 20px; margin-bottom: 6px; }
+    .notice > h1 + p { margin-top: 4px; }
+
     /* Social icon row */
     .social-icons { display: flex; gap: 10px; margin-bottom: 48px; }
     .social-icons a { display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--toggle-border); background: var(--toggle-bg); color: var(--text); text-decoration: none; transition: opacity 0.1s; }
@@ -40,11 +104,6 @@
     .app-list a:hover { background: var(--card-hover); }
     .app-icon { width: 48px; height: 48px; border-radius: 11px; overflow: hidden; flex-shrink: 0; }
     .app-icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .app-icon .icon-dark { display: none; }
-    @media (prefers-color-scheme: dark) {
-      .app-icon .icon-light { display: none; }
-      .app-icon .icon-dark  { display: block; }
-    }
     .app-info .name { font-weight: 600; font-size: 16px; }
     .app-info .desc { font-size: 13px; color: var(--text-secondary); }
 
@@ -163,8 +222,10 @@
     <li>
       <a href="https://moniq.cc/">
         <div class="app-icon">
-          <img class="icon-light" src="assets/moniq-icon.png?v=20260502" alt="Moniq app icon">
-          <img class="icon-dark"  src="assets/moniq-icon-dark.png?v=20260502" alt="">
+          <picture>
+            <source srcset="assets/moniq-icon-dark-96.webp" media="(prefers-color-scheme: dark)">
+            <img src="assets/moniq-icon-96.webp" width="48" height="48" alt="Moniq app icon">
+          </picture>
         </div>
         <div class="app-info">
           <div class="name">Moniq</div>
@@ -175,7 +236,7 @@
     <li>
       <a href="timoo/">
         <div class="app-icon" style="background:#fff;padding:5px;">
-          <img src="timoo/assets/timoo-icon.png" alt="Timoo app icon">
+          <img src="timoo/assets/timoo-icon-96.webp" width="38" height="38" alt="Timoo app icon">
         </div>
         <div class="app-info">
           <div class="name">Timoo <span style="font-weight:400;color:var(--text-secondary);">(Under construction)</span></div>
